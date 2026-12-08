@@ -1,3 +1,10 @@
+# Security fix (2.0.3, December 2026)
+
+Version 2.0.3 fixes security issues in the mobile API: unauthenticated actions (device-token update/delete, a test action
+that sent push notifications), SQL injection in the order and client filters, and a weak token check. **Update every
+installation** with `var/connect/Magento_Mobile_Admin_API-2.0.3.tgz` (Magento Connect "Direct package file upload", as below).
+Tokens of active administrators keep working.
+
  Для установки модуля необходимо:
  
  1. Disable Compilation (System->Tools->Compilation->Disable)
