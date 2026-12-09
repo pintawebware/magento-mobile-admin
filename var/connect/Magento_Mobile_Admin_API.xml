@@ -9,7 +9,7 @@
    <description>Module creates a custom API for working with the mobile application Magento Mobile Admin. This module does not extend the functionality of Magento, but it allows you to view information about clients, goods and orders via a mobile application. Also it allow to manage push-notification when creating a new order.</description>
    <license>GPL</license>
    <license_uri/>
-   <version>2.0.2</version>
+   <version>2.0.3</version>
    <stability>stable</stability>
    <notes>Stable release</notes>
    <authors>
